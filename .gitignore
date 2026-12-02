@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+# données et résultats : dans ../shapes-datasets ou ignorés
+*.ply
+*.npz
+*.npy
+*.png
+*.pth
+checkpoints*/
